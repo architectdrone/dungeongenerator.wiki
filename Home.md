@@ -1,0 +1,1 @@
+Hello there! This is the official wiki for my Dungeon Generator. There's not a lot here at present, but I hope to add information about how the algorithim (will) work, and information relating to the Tile, Tileset, and Board classes.
